@@ -4,7 +4,7 @@ For most datasets, new data is added regularly. For this type of datasets, it wi
 
 Here the caller needs to keep track of the time of the last scan and can specify it when invoking the scan.
 
-### sample invocation
+### Sample invocation
 
 ```
 chlorine-hadoop.sh -i /data/csv_nohive -o /user/benoy/3 -q regular -scanfrom 1457910727081
