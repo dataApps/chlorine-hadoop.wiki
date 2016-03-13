@@ -13,7 +13,9 @@ chlorine-hadoop.sh -i /data/csv_nohive -o /user/benoy/3 -q regular -scanfrom 145
 ## Using inc option
 
 Here the program keeps track of the time-stamp in a file. The caller has to specify the path to the file. 
+
 During the first run, the file may not be present. The program uses the default value of 0 as the timestamp and scan all the files under the input directory recursively.
+
 Once the scan is successfully completed, the program stores the scan-start-time in the specified file. For next runs, the timestamp is read from the file and for each successful run, the file is updated with the new timestamp.
 
 ### sample invocation
