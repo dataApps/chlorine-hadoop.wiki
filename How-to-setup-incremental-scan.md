@@ -18,7 +18,7 @@ During the first run, the file may not be present. The program uses the default 
 
 Once the scan is successfully completed, the program stores the scan-start-time in the specified file. For next runs, the timestamp is read from the file and for each successful run, the file is updated with the new timestamp.
 
-### sample invocation
+### Sample invocation
 
 ```
 chlorine-hadoop.sh -i /data/csv_nohive -o /user/benoy/3 -q regular -inc <path-to-file>
